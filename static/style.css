@@ -1,0 +1,417 @@
+body, 
+.container, 
+header, 
+.result-box, 
+input[type="file"], 
+button, 
+.file-name, 
+h1, h2, h3, p, label {
+    transition: 
+        background-color 0.4s ease, 
+        color 0.4s ease, 
+        border-color 0.4s ease, 
+        box-shadow 0.4s ease;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #89aae8, #cfdef3);
+    color: #333;
+}
+
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.icon {
+    font-size: 60px;
+    color: #2d7de6;
+}
+
+h1 {
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+p {
+    color: #666;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="file"] {
+    padding: 10px;
+    border: 2px dashed #4a90e2;
+    border-radius: 10px;
+    background-color: #f4f9ff;
+}
+
+button {
+    background: #37ace7;
+    color: rgb(255, 255, 255);
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #143ad0;
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e8f0fe;
+    border-left: 5px solid #4a90e2;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result {
+    font-weight: bold;
+    font-size: 20px;
+    color: #2c3e50;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #89aae8, #cfdef3);
+    color: #333;
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: slideUp 0.8s ease-in-out;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.icon {
+    font-size: 60px;
+    color: #2d7de6;
+    animation: rotateIcon 1.5s ease-in-out;
+}
+
+@keyframes rotateIcon {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-10deg); }
+    100% { transform: rotate(0deg); }
+}
+
+h1 {
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+p {
+    color: #666;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="file"] {
+    padding: 12px;
+    border: 2px dashed #4a90e2;
+    border-radius: 12px;
+    background-color: #f4f9ff;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="file"]:hover {
+    border-color: #2d7de6;
+    box-shadow: 0 0 10px rgba(45, 125, 230, 0.3);
+}
+
+button {
+    background: linear-gradient(135deg, #37ace7, #2d7de6);
+    color: #fff;
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: all 0.4s ease;
+}
+
+button:hover::before {
+    left: 100%;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e8f0fe;
+    border-left: 5px solid #4a90e2;
+    border-radius: 10px;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+.result {
+    font-weight: bold;
+    font-size: 22px;
+    color: #2c3e50;
+    animation: pop 0.6s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+.custom-file {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.file-btn {
+    background: #2d7de6;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s ease;
+}
+
+.file-btn:hover {
+    background: #1f5fc0;
+}
+
+.file-name {
+    font-size: 14px;
+    color: #444;
+    font-style: italic;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+/* Spinner animation */
+.spinner::after {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-left: 10px;
+    border: 2px solid #fff;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    vertical-align: middle;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Optional: button disabled style */
+button:disabled {
+    background-color: #7fbff1;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+/* Toggle switch styling */
+.theme-toggle {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #2d7de6;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* DARK MODE STYLES */
+body.dark {
+    background: linear-gradient(to right, #121212, #1f1f1f);
+    color: #f0f0f0;
+}
+
+body.dark .container {
+    background: #2a2a2a;
+    box-shadow: 0 10px 30px rgba(255,255,255,0.05);
+}
+
+body.dark .result-box {
+    background-color: #3b3b3b;
+    border-left-color: #4a90e2;
+}
+
+body.dark input[type="file"] {
+    background-color: #444;
+    border-color: #4a90e2;
+    color: #eee;
+}
+
+body.dark button {
+    background-color: #4a90e2;
+}
+
+body.dark button:hover {
+    background-color: #2d7de6;
+}
+/* TEXT COLOR ENHANCEMENTS FOR DARK MODE */
+
+/* General body text color already included: */
+body.dark {
+    background: linear-gradient(to right, #121212, #1f1f1f);
+    color: #e6e6e6; /* brighter and easier to read */
+}
+
+/* Headings */
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+    color: #f1f1f1;
+}
+
+/* Paragraphs & labels */
+p, label {
+    color: #555;
+}
+
+body.dark p,
+body.dark label {
+    color: #cfcfcf;
+}
+
+/* File name text */
+.file-name {
+    color: #444;
+}
+
+body.dark .file-name {
+    color: #bbbbbb;
+}
+
+/* Result text color */
+.result {
+    color: #2c3e50;
+}
+
+body.dark .result {
+    color: #e8f0ff;
+}
+
+/* Input field text color */
+body.dark input[type="file"] {
+    color: #f0f0f0;
+}
+
+.slider {
+    transition: background-color 0.4s ease;
+}
+
+.slider:before {
+    transition: transform 0.4s ease, background-color 0.4s ease;
+}

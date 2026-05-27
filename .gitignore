@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv/
+ENV/
+
+# Python caching & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# User uploads (ignore all uploads but keep the directory)
+uploads/*
+!uploads/.gitkeep
+
+# Environment files
+.env
+.flaskenv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
